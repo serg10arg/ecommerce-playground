@@ -1,0 +1,23 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: notification-service
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: notificationId # Podemos volver al ID original
+      auto-offset-reset: earliest # Como está vacío, leerá desde el principio
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+
+      # Usamos JSON Deserializer para que convierta automático
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+
+      properties:
+        spring.json.trusted.packages: "*"
+        # Importante: Como los paquetes no coinciden (order vs notification),
+        # le decimos que ignore el header y use nuestra clase local.
+        spring.json.use.type.headers: false
+        spring.json.value.default.type: com.ecommerce_playground.notification.OrderPlacedEvent

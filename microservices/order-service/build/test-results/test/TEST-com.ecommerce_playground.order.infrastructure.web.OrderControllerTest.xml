@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ecommerce_playground.order.infrastructure.web.OrderControllerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-04T16:46:18.543Z" hostname="SERGIOHC" time="0.349">
+  <properties/>
+  <testcase name="shouldCreateOrderViaApi()" classname="com.ecommerce_playground.order.infrastructure.web.OrderControllerTest" time="0.349"/>
+  <system-out><![CDATA[2026-01-04T13:46:17.230-03:00  INFO 17132 --- [order-service] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ecommerce_playground.order.infrastructure.web.OrderControllerTest]: OrderControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-01-04T13:46:17.266-03:00  INFO 17132 --- [order-service] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ecommerce_playground.order.OrderServiceApplication for test class com.ecommerce_playground.order.infrastructure.web.OrderControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.0)
+
+2026-01-04T13:46:17.333-03:00  INFO 17132 --- [order-service] [    Test worker] c.e.o.i.web.OrderControllerTest          : Starting OrderControllerTest using Java 24.0.2 with PID 17132 (started by sergg in C:\Users\sergg\Proyectos\ecommerce-playground\microservices\order-service)
+2026-01-04T13:46:17.334-03:00  INFO 17132 --- [order-service] [    Test worker] c.e.o.i.web.OrderControllerTest          : No active profile set, falling back to 1 default profile: "default"
+2026-01-04T13:46:18.497-03:00  INFO 17132 --- [order-service] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-01-04T13:46:18.498-03:00  INFO 17132 --- [order-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-01-04T13:46:18.501-03:00  INFO 17132 --- [order-service] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-01-04T13:46:18.531-03:00  INFO 17132 --- [order-service] [    Test worker] c.e.o.i.web.OrderControllerTest          : Started OrderControllerTest in 1.249 seconds (process running for 8.195)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

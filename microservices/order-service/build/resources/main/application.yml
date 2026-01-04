@@ -1,0 +1,46 @@
+server:
+  port: 8081  # ¡Crucial! Evita conflicto con el Gateway
+
+spring:
+  application:
+    name: order-service  # Identidad del servicio (útil para Eureka/Logs)
+
+  datasource:
+    url: jdbc:h2:mem:orderdb  # Base de datos en memoria
+    driverClassName: org.h2.Driver
+    username: sa
+    password: password
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update  # Crea las tablas automáticamente basadas en tus Entidades
+    show-sql: true      # Te mostrará las queries en consola (bueno para aprender)
+
+  h2:
+    console:
+      enabled: true     # Para ver la DB en el navegador
+      path: /h2-console
+
+  kafka:
+    bootstrap-servers: localhost:9092 # direccion de tu docker
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      properties:
+        spring.json.add.type.headers: false # simplifica el mensaje para clientes no java
+
+# ... configuración existente de server y spring ...
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      inventoryCB: # Nombre de nuestro interruptor
+        registerHealthIndicator: true
+        slidingWindowSize: 5        # Mira las últimas 5 llamadas
+        minimumNumberOfCalls: 3     # Necesita al menos 3 llamadas para decidir
+        permittedNumberOfCallsInHalfOpenState: 3
+        automaticTransitionFromOpenToHalfOpenEnabled: true
+        waitDurationInOpenState: 5s # Espera 5 segundos antes de reintentar
+        failureRateThreshold: 50    # Si el 50% falla, ABRE el circuito
+        eventConsumerBufferSize: 10

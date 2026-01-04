@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/microservices/api-gateway/ecommerce-playground.microservices.api-gateway.main.iml" filepath="$PROJECT_DIR$/.idea/modules/microservices/api-gateway/ecommerce-playground.microservices.api-gateway.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/microservices/api-gateway/ecommerce-playground.microservices.api-gateway.test.iml" filepath="$PROJECT_DIR$/.idea/modules/microservices/api-gateway/ecommerce-playground.microservices.api-gateway.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/microservices/inventory-service/ecommerce-playground.microservices.inventory-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/microservices/inventory-service/ecommerce-playground.microservices.inventory-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/microservices/inventory-service/ecommerce-playground.microservices.inventory-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/microservices/inventory-service/ecommerce-playground.microservices.inventory-service.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/microservices/notification-service/ecommerce-playground.microservices.notification-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/microservices/notification-service/ecommerce-playground.microservices.notification-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/microservices/notification-service/ecommerce-playground.microservices.notification-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/microservices/notification-service/ecommerce-playground.microservices.notification-service.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/microservices/order-service/ecommerce-playground.microservices.order-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/microservices/order-service/ecommerce-playground.microservices.order-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/microservices/order-service/ecommerce-playground.microservices.order-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/microservices/order-service/ecommerce-playground.microservices.order-service.test.iml" />
+    </modules>
+  </component>
+</project>

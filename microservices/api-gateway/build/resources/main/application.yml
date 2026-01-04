@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+  cloud:
+    gateway:
+      routes:
+        # RUTA 1: Si alguien pide /api/orders -> mándalo a order-service
+        - id: order-service-route
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/orders/**
+
+        # RUTA 2: Si alguien pide /api/inventory -> mándalo a inventory-service
+        - id: inventory-service-route
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/inventory/**

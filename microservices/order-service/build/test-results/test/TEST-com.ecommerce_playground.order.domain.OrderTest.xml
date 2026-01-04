@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ecommerce_playground.order.domain.OrderTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-01-04T16:46:12.963Z" hostname="SERGIOHC" time="0.004">
+  <properties/>
+  <testcase name="shouldMarkOrderAsPaid()" classname="com.ecommerce_playground.order.domain.OrderTest" time="0.001"/>
+  <testcase name="shouldCreateOrderWithPendingStatus()" classname="com.ecommerce_playground.order.domain.OrderTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
